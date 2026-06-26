@@ -1,0 +1,107 @@
+“Hello everyone.
+
+Today, I’m going to present our project called CardioCare – an IoT-Based Health Monitoring System.
+
+This project is designed to continuously monitor important human health parameters such as heart rate, blood oxygen level (SpO₂), and body temperature in real time, and display them remotely using the Internet of Things.”
+
+PROBLEM STATEMENT & NEED (0:30 – 1:00)
+
+“Heart-related diseases and sudden health issues are increasing rapidly, especially among elderly people.
+
+Traditional health monitoring requires frequent hospital visits and does not provide continuous tracking.
+
+So, there is a strong need for a low-cost, portable, and real-time health monitoring system that can work remotely and alert users instantly.
+
+That is the problem our CardioCare system aims to solve.”
+
+PROJECT OVERVIEW (1:00 – 1:30)
+
+“CardioCare is an IoT-based vital health monitoring system that uses biomedical sensors connected to an ESP8266 microcontroller.
+
+The collected data is sent wirelessly to a web server, where it is displayed on a live dashboard that can be accessed from any device.”
+
+COMPONENTS USED (1:30 – 2:30)
+
+“Now let me explain the hardware components used in this project.”
+
+1. ESP8266 NodeMCU
+
+“The ESP8266 NodeMCU is the main controller of our project.
+It processes sensor data and sends it to the server using Wi-Fi.
+It acts as the brain of the entire system.”
+
+2. MAX30102 SpO₂ Sensor
+
+“This sensor measures blood oxygen saturation and also provides pulse data.
+It works using light absorption principles and is commonly used in pulse oximeters.”
+
+3. Pulse Sensor (HBT v1.0)
+
+“This is a heartbeat sensor used to measure heart rate in BPM.
+It detects blood flow changes in the fingertip using light reflection.”
+
+4. Temperature Sensor (DS18B20 / LM35)
+
+“This sensor measures body temperature.
+It provides accurate and stable readings, useful for detecting fever conditions.”
+
+5. Supporting Components
+
+“We also use resistors, jumper wires, breadboard, and a power supply for proper connections.”
+
+WORKING PRINCIPLE (2:30 – 3:20)
+
+“Now let’s understand how the system works.
+
+When a user places their finger on the sensors:
+
+The pulse sensor detects heartbeats
+
+The MAX30102 measures SpO₂ levels
+
+The temperature sensor measures body temperature
+
+All these signals are read by the ESP8266.
+The controller processes the data and converts it into meaningful values like BPM, SpO₂ percentage, and temperature in Celsius.”
+
+SOFTWARE IMPLEMENTATION (3:20 – 4:10)
+
+“The software part consists of two main sections.”
+
+Microcontroller Programming
+
+“The ESP8266 is programmed using the Arduino IDE.
+Libraries are used to read sensor data, process signals, and connect to Wi-Fi.
+The data is formatted in JSON and sent to the server.”
+
+Web Server & Dashboard
+
+“We use a Flask-based web server to receive the data.
+The dashboard displays real-time graphs for heart rate, SpO₂, and temperature.
+Alerts are generated if values go beyond safe limits.”
+
+FINAL OUTPUT & RESULTS (4:10 – 4:40)
+
+“The system successfully displays:
+
+Live heart rate in BPM
+
+Blood oxygen level in percentage
+
+Body temperature in degrees Celsius
+
+The dashboard updates every few seconds and allows remote health monitoring.”
+
+CONCLUSION (4:40 – 5:00)
+
+“To conclude, the CardioCare system is a low-cost, reliable, and effective IoT-based health monitoring solution.
+
+It is especially useful for elderly care, home monitoring, and remote healthcare applications.
+
+This project demonstrates how IoT and biomedical sensors can improve healthcare accessibility and safety.
+
+Thank you.”
+
+✅ Optional Closing Line (if needed)
+
+“This is our CardioCare project. Thank you for watching.”
